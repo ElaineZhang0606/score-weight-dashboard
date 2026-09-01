@@ -70,10 +70,22 @@ h2 {
 }
 
 .topbar-actions {
+  display: grid;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.action-row {
   display: inline-flex;
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: 10px;
+}
+
+.sample-note {
+  color: #8a5a12;
+  font-size: 12px;
+  text-align: right;
 }
 
 .upload-button,
@@ -637,6 +649,14 @@ tbody tr:hover {
 
   .topbar-actions {
     justify-content: flex-start;
+  }
+
+  .action-row {
+    justify-content: flex-start;
+  }
+
+  .sample-note {
+    text-align: left;
   }
 
   .dashboard {
