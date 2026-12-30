@@ -80,7 +80,7 @@ els.loadSample.addEventListener("click", async () => {
   els.loadSample.disabled = true;
   els.loadSample.textContent = "加载中...";
   try {
-    const response = await fetch("./sample-data/synthetic_score_sample.csv?v=20260901b");
+    const response = await fetch("./sample-data/synthetic_score_sample.csv?v=sample-40-per-day");
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const text = await response.text();
     loadCsv(text);
